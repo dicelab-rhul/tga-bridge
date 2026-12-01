@@ -43,13 +43,27 @@
     </header>
 
     <section id="about">
-      <h2>About the Bridge</h2>
-      <p>Autoformalization plays a growing role in connecting language models with formal tools. TGA brings together communities tackling related challenges in semantic faithfulness, evaluation, robustness, and human involvement. The aim is to exchange methods and build shared vocabulary and collaborations.</p>
+      <h2>Aims and scope</h2>
+      <p>Formal representations let machines reason reliably: proofs checked in Lean, specifications verified by model checkers, planning domains solved in PDDL, ontologies queried in OWL. Yet most of the knowledge we want these systems to use, from mathematical arguments and software requirements to regulations and task descriptions, is written in natural language. Large language models have made translating it into formal representations, known as autoformalization, far more feasible, and progress is under way in many communities at once. These communities have largely worked apart, yet they share one core question: how do we know that a formalization is faithful to its source and reliable enough to reason with? Answering it means assessing semantic faithfulness; detecting errors, omissions, and unintended consequences; deciding when alternative formalizations are equivalent; evaluating systems when reference formalizations are scarce or not unique; and drawing on human expertise where sources are ambiguous or interpretive choices must be made.</p>
+      <p>As an AAAI Bridge, TGA connects communities that rarely meet: interactive theorem proving and formalized mathematics, formal methods and verification, logic and declarative programming, automated planning, knowledge representation and reasoning, NLP, and human–computer interaction, together with application areas such as law, science, and engineering. By building a shared vocabulary and identifying techniques that transfer across fields, the Bridge aims to lay the groundwork for general methods, evaluation frameworks, benchmarks, and tools for trustworthy autoformalization.</p>
     </section>
 
     <section id="topics">
-      <h2>Topics</h2>
-      <p>We welcome work across proof assistants (e.g., Lean, Coq, Isabelle), formal logics and verification, Prolog/ASP/Datalog, automated planning (PDDL), and knowledge representation (OWL/RDF), including LLM-based and neuro-symbolic approaches, benchmarks, interfaces, and applications.</p>
+      <h2>Topics of interest</h2>
+      <p>Topics include, but are not limited to:</p>
+      <ul>
+        <li>Autoformalization into proof assistants (Lean, Isabelle, Coq/Rocq), specification and verification languages, logic programs (Prolog, ASP, Datalog), planning languages (PDDL), ontologies and knowledge graphs (OWL, RDF), and other formal targets</li>
+        <li>LLM-based, neuro-symbolic, rule-based, and retrieval-augmented approaches, including agents that use feedback from provers, solvers, planners, and reasoners</li>
+        <li>Checking semantic faithfulness, including whether quantifiers, conditions, exceptions, implicit assumptions, and context are preserved</li>
+        <li>Verification, testing, counterexample generation, and debugging of formalizations</li>
+        <li>Semantic and behavioural equivalence of alternative formalizations</li>
+        <li>Datasets, benchmarks, shared tasks, evaluation metrics, and reproducibility, including evaluation without a single ground truth</li>
+        <li>Ambiguity, underspecification, and alternative interpretations of informal sources</li>
+        <li>Human-in-the-loop workflows, interfaces, and expert feedback</li>
+        <li>Traceability, versioning, and maintenance of formal artefacts</li>
+        <li>Transfer of methods across domains and target formalisms, towards general, domain-agnostic autoformalization</li>
+        <li>Applications in mathematics, software and hardware verification, planning and robotics, law and regulation, science, and education</li>
+      </ul>
     </section>
 
     <section id="format">
