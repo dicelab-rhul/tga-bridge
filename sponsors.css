@@ -1,3 +1,21 @@
+/* TGA conference banner */
+
+.tga-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 24px 0;
+  border-radius: 6px;
+}
+
+@media (max-width: 550px) {
+  .tga-banner {
+    margin: 16px 0 20px;
+    border-radius: 4px;
+  }
+}
+
+
 .sponsor-logos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
