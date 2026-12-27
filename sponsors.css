@@ -1,41 +1,95 @@
-/* TGA conference banner */
+/* TGA website colour palette */
 
-.tga-banner {
+:root {
+  --tga-navy: #11263A;
+  --tga-orange: #F4A340;
+  --tga-ice-blue: #A9D6E8;
+  --tga-blue: #174E80;
+  --tga-charcoal: #202B35;
+  --tga-muted: #536575;
+  --tga-off-white: #F5F7F9;
+  --tga-white: #FFFFFF;
+  --tga-border: #D9E1E7;
+}
+
+/* Page colours */
+
+html body {
+  background: var(--tga-white);
+  color: var(--tga-charcoal);
+}
+
+/* Headings */
+
+main h1,
+main h2,
+main h3 {
+  color: var(--tga-navy);
+}
+
+/* Orange accent below section headings */
+
+main section h2::after {
+  content: "";
   display: block;
-  width: 100%;
-  height: auto;
-  margin: 24px 0;
-  border-radius: 6px;
+  width: 40px;
+  height: 3px;
+  margin-top: 8px;
+  margin-bottom: 14px;
+  background: var(--tga-orange);
 }
 
-@media (max-width: 550px) {
-  .tga-banner {
-    margin: 16px 0 20px;
-    border-radius: 4px;
-  }
+/* Links */
+
+main a {
+  color: var(--tga-blue);
 }
 
-
-.sponsor-logos {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: center;
-  justify-items: center;
-  gap: 30px;
-  padding: 16px 0;
+main a:hover {
+  color: var(--tga-navy);
 }
 
-.sponsor-logos img {
-  display: block;
-  width: 100%;
-  max-width: 200px;
-  height: 100px;
-  object-fit: contain;
+/* Primary buttons */
+
+main a.link {
+  background: var(--tga-navy);
+  color: var(--tga-white);
 }
 
-@media (max-width: 550px) {
-  .sponsor-logos {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
+main a.link:hover,
+main a.link:focus {
+  background: var(--tga-blue);
+  color: var(--tga-white);
+}
+
+/* Secondary text */
+
+main .eyebrow,
+main .meta,
+main .small {
+  color: var(--tga-muted);
+}
+
+/* Section separators */
+
+main header,
+main section {
+  border-bottom-color: var(--tga-border);
+}
+
+/* Programme table colours */
+
+.schedule thead th {
+  background: var(--tga-navy);
+  color: var(--tga-white);
+}
+
+.schedule tbody tr:nth-child(even) {
+  background: var(--tga-off-white);
+}
+
+/* Footer */
+
+body footer {
+  color: var(--tga-muted);
 }
