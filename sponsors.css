@@ -93,3 +93,47 @@ main section {
 body footer {
   color: var(--tga-muted);
 }
+
+/* Conference banner */
+
+.tga-banner {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 24px 0;
+  border-radius: 6px;
+}
+
+/* Sponsor logos */
+
+.sponsor-logos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  gap: 30px;
+  padding: 16px 0;
+}
+
+.sponsor-logos img {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  height: 100px;
+  object-fit: contain;
+}
+
+/* Mobile layout */
+
+@media (max-width: 550px) {
+  .tga-banner {
+    margin: 16px 0 20px;
+    border-radius: 4px;
+  }
+
+  .sponsor-logos {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
